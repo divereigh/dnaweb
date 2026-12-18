@@ -38,7 +38,7 @@ ALTER TABLE dna_region
 -- South Asia is marked by macro-region rather than by key, because the
 -- 2026 estimate renumbered nearly every one of its regions:
 --
---   UPDATE dna_region SET icon = 'Colours_of_India.png'
+--   UPDATE dna_region SET icon = 'Flag_of_India.svg'
 --    WHERE macroRegionKey IN ('west_south_india','greater_indus','bengal_himalayas');
 --
 -- Several regions may share one icon — the matches page shows it once per
